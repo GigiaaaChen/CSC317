@@ -1,0 +1,13 @@
+{
+    "files.associations": {
+        "algorithm": "cpp",
+        "condition_variable": "cpp",
+        "future": "cpp",
+        "mutex": "cpp",
+        "random": "cpp",
+        "xtr1common": "cpp",
+        "cmath": "cpp",
+        "iostream": "cpp",
+        "vector": "cpp"
+    }
+}

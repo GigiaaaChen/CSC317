@@ -1,0 +1,13 @@
+
+**/build*/
+**/build_*/
+**/out*/
+**/_deps/
+**/cmake-build*/
+**/CMakeFiles/
+**/CMakeCache.txt
+**/*.obj
+**/*.o
+**/*.exe
+**/*.dll
+**/*.pdb
